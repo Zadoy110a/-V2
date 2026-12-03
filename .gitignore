@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-game-only/
+kairo-pachinko-game-only.zip
+build/
+.env
+.env.local
+.env.*.local
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+data/
+apps/server/data/
+*.log
+.DS_Store
+
+

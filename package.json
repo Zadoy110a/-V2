@@ -1,0 +1,23 @@
+{
+  "name": "kairo-pachinko",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm --workspace=@kairo/web run dev",
+    "build": "npm --workspace=@kairo/shared run build && npm --workspace=@kairo/game-config run build && node scripts/build-game-only.mjs",
+    "build:game-only": "node scripts/build-game-only.mjs",
+    "start": "node scripts/serve-game.mjs",
+    "typecheck": "npm --workspace=@kairo/shared run typecheck && npm --workspace=@kairo/game-config run typecheck && npm --workspace=@kairo/web run typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}
